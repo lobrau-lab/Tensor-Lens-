@@ -1,0 +1,6 @@
+{
+  "name": "TensorLens — LLM Model File Inspector",
+  "description": "Zero-copy local inspector, safe disassembler, and non-destructive metadata editor for .safetensors, .gguf, .onnx, and PyTorch .bin model files, bundled with the model_inspector.py Python CLI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
